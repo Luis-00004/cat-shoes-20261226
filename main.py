@@ -2,19 +2,18 @@
 """Cat Shoes excuse entry.
 
 Angle: the cat is not a landlord collecting rent or a party to a peace
-treaty; it is an airport security checkpoint officer who has parked
-itself on both shoes and flagged the left sneaker for a second
-screening. The lateness is procedural: nobody leaves the checkpoint
-until the screening clears, and the officer is asleep on the evidence.
-The joke lands in one frame: both shoes occupied, one sneaker flagged,
-and the human stuck in line behind a cat who outranks them.
+treaty; she is a security checkpoint officer who confiscated both
+shoes, then fell asleep on the evidence. The lateness is procedural:
+the shoes are seized, the officer is out cold, and the human is
+cleared to go nowhere until the checkpoint reopens. The joke lands in
+one frame: confiscation, evidence, and a clearance that clears nothing.
 """
 import os
 
 ENTRY = (
-    "Sorry I'm late — my cat is sitting on both shoes running "
-    "airport security, and my left sneaker just got flagged for a "
-    "second screening."
+    "I'm running late: my cat confiscated my shoes at her "
+    "security checkpoint and fell asleep on the evidence, so "
+    "I'm cleared to go nowhere."
 )
 
 
